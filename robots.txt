@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# NakshYard Studio — Static Hub
+# Primary: https://nakshyard.pages.dev
+# Mirror:  https://nakshyard.onrender.com

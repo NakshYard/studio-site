@@ -1,0 +1,9 @@
+# NakshYard Studio — Cloudflare Pages routing hints
+# Convenience short aliases; directory index routes are served automatically.
+
+/support   /support.html         301
+/privacy   /legal/privacy.html   301
+/terms     /legal/terms.html     301
+/refunds   /legal/refunds.html   301
+/legal     /legal/privacy.html   301
+/legal/    /legal/privacy.html   301
