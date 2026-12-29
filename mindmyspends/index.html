@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MindMySpends — Product Handoff Sheet | NakshYard Studio</title>
+  <title>MindMySpends — NakshYard Studio</title>
   <meta name="description" content="MindMySpends by NakshYard Studio: Daily Runway, 100% On-Device Vault, Encrypted SafeRooms, Debt Simplifier with P2P UPI Quick Pay, and Spend Wrapped." />
-  <meta name="theme-color" content="#F3EFE6" />
+  <meta name="theme-color" content="#0b1118" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="/assets/styles.css" />
+  <link rel="stylesheet" href="/assets/mindmyspends.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -16,23 +16,24 @@
     <span class="scroll-meter__bar"></span>
   </div>
 
-  <!-- Top Spec Bar -->
+  <!-- Shared Navigation Back to Studio Hub (Dark Aero Glass) -->
   <header class="topbar">
     <div class="topbar__inner">
-      <a class="brand" href="/index.html" aria-label="NakshYard Studio Home">
+      <a class="brand" href="/index.html" aria-label="Back to NakshYard Studio Hub">
         <svg class="brand__mark" viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
-          <rect width="32" height="32" fill="#F3EFE6" />
-          <rect x="2" y="2" width="28" height="28" fill="none" stroke="#171614" stroke-width="2.2" />
-          <path d="M9 23V9l14 14V9" fill="none" stroke="#171614" stroke-width="2.6" stroke-linecap="square" />
-          <rect x="22" y="2" width="8" height="8" fill="#1D4ED8" />
+          <rect width="32" height="32" fill="#0b1118" />
+          <rect x="2" y="2" width="28" height="28" fill="none" stroke="#e6eef7" stroke-width="2.2" />
+          <path d="M9 23V9l14 14V9" fill="none" stroke="#e6eef7" stroke-width="2.6" stroke-linecap="square" />
+          <rect x="22" y="2" width="8" height="8" fill="#38bdf8" />
         </svg>
         <span>NAKSHYARD <span class="brand__sep">//</span> STUDIO HUB</span>
       </a>
 
       <nav class="topbar__nav" aria-label="Primary navigation">
         <ul class="nav-links">
-          <li><a href="/index.html">Hub</a></li>
+          <li><a href="/index.html">← Hub</a></li>
           <li><a href="/mindmyspends/index.html" aria-current="page">MindMySpends</a></li>
+          <li><a href="/index.html#bay-04">Feedback</a></li>
           <li><a href="/support.html">Support</a></li>
           <li><a href="/legal/privacy.html">Privacy</a></li>
         </ul>
@@ -47,9 +48,10 @@
 
     <div class="mobile-nav" id="mobile-drawer" data-mobile-nav>
       <ul class="mobile-nav__list">
-        <li><a href="/index.html"><span>Studio Hub</span><span class="mono">00</span></a></li>
+        <li><a href="/index.html"><span>← Studio Hub</span><span class="mono">00</span></a></li>
         <li><a href="/mindmyspends/index.html" aria-current="page"><span>MindMySpends</span><span class="mono">01</span></a></li>
-        <li><a href="/support.html"><span>Support &amp; Deletion</span><span class="mono">02</span></a></li>
+        <li><a href="/index.html#bay-04"><span>Feedback &amp; Requests</span><span class="mono">04</span></a></li>
+        <li><a href="/support.html"><span>Support &amp; Deletion</span><span class="mono">S1</span></a></li>
         <li><a href="/legal/privacy.html"><span>Privacy Policy</span><span class="mono">L1</span></a></li>
         <li><a href="/legal/terms.html"><span>Terms of Use</span><span class="mono">L2</span></a></li>
         <li><a href="/legal/refunds.html"><span>Refund Policy</span><span class="mono">L3</span></a></li>
@@ -64,122 +66,139 @@
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="/index.html">Studio Hub</a>
       <span aria-hidden="true">/</span>
-      <span>BAY 01 · MindMySpends</span>
+      <span>Bay 01 · MindMySpends</span>
     </nav>
 
-    <!-- Product Handoff Sheet -->
-    <section class="sheet" aria-labelledby="mms-title">
-      <div class="sheet__meta">
-        <span><strong>BAY 01</strong> · PRODUCT HANDOFF SHEET</span>
-        <span>STATUS: <span class="status-tag" style="margin-left:0.35rem;">V1 Frozen</span></span>
-        <span>APP UI: DARK AERO GLASS COCKPIT</span>
+    <!-- Dark Aero Glass Hero Cockpit -->
+    <section class="glass-panel aero-hero" aria-labelledby="mms-title">
+      <div class="aero-hero__meta">
+        <span>BAY 01 · PERSONAL &amp; SHARED FINANCE</span>
+        <span class="pill pill--live">Available Now</span>
       </div>
-      <div class="ruler-strip" aria-hidden="true"></div>
 
-      <div class="page-hero">
-        <p class="eyebrow">NakshYard Studio · Personal &amp; Shared Finance</p>
-        <h1 id="mms-title">MindMySpends</h1>
-        <p class="page-hero__lead">
-          Know what you can spend today without handing your financial history to an ad network. Fast local-first expense tracking paired with end-to-end encrypted shared SafeRooms when you need to split costs with others.
-        </p>
+      <div class="aero-hero__grid">
+        <div>
+          <p class="eyebrow">NakshYard Studio</p>
+          <h1 id="mms-title">MindMySpends</h1>
+          <p class="aero-hero__lead">
+            Know what you can spend today without handing your financial history to an ad network. Fast local-first expense tracking paired with end-to-end encrypted SafeRooms when you split costs with others.
+          </p>
 
-        <div class="hero__actions">
-          <!-- SWAP: Replace #access-slots with production Web App / SafeRoom Companion URL when live -->
-          <a class="btn btn--primary" href="#web-companion-handoff">Web App &amp; SafeRoom Companion</a>
-          <a class="btn" href="#tier-table">Compare Tiers</a>
-          <a class="btn" href="/support.html">Support &amp; Backups</a>
+          <div class="aero-actions">
+            <a class="btn btn--primary" href="#access-slots">Access &amp; Downloads</a>
+            <a class="btn" href="#tier-table">Compare Tiers</a>
+            <a class="btn" href="/index.html#bay-04">Share Feedback</a>
+          </div>
         </div>
-      </div>
 
-      <!-- Core Highlights -->
-      <div class="highlight-grid" aria-label="Core highlights">
-        <article class="highlight-item">
-          <span class="highlight-item__num">SPEC 01</span>
-          <h3>Daily Runway</h3>
-          <p>See what remains safe to spend today based on your active budget pacing—built for quick everyday check-ins, not spreadsheet homework.</p>
-        </article>
-
-        <article class="highlight-item">
-          <span class="highlight-item__num">SPEC 02</span>
-          <h3>100% On-Device Vault</h3>
-          <p>Your personal ledger lives directly on your device without forcing an account. Works instantaneously offline with zero telemetry or ad SDKs.</p>
-        </article>
-
-        <article class="highlight-item">
-          <span class="highlight-item__num">SPEC 03</span>
-          <h3>Encrypted SafeRooms + Dedicated Settlement Ledger</h3>
-          <p>Shared rooms for trips, flats, or groups keep encrypted records with a separate settlement ledger so shared dues never muddy your personal runway.</p>
-        </article>
-
-        <article class="highlight-item">
-          <span class="highlight-item__num">SPEC 04</span>
-          <h3>Debt Simplifier + P2P UPI Quick Pay</h3>
-          <p>Collapse tangled group splits into the fewest possible transfers and jump straight into P2P UPI quick pay when it is time to settle up.</p>
-        </article>
-
-        <article class="highlight-item">
-          <span class="highlight-item__num">SPEC 05</span>
-          <h3>Spend Wrapped</h3>
-          <p>Clean periodic recaps generated locally from your own entries—spot habits and category shifts without uploading your private spending log.</p>
-        </article>
+        <aside class="cockpit-preview" aria-label="MindMySpends feature snapshot">
+          <div class="cockpit-preview__label">
+            <span>At a Glance</span>
+            <span class="pill pill--aero">Local-First</span>
+          </div>
+          <ul class="cockpit-preview__list">
+            <li><span>Personal Vault</span><strong>100% On-Device</strong></li>
+            <li><span>Daily Guidance</span><strong>Daily Runway</strong></li>
+            <li><span>Shared Expenses</span><strong>Encrypted SafeRooms</strong></li>
+            <li><span>Quick Settle</span><strong>Debt Simplifier + UPI</strong></li>
+            <li><span>Recaps</span><strong>Local Spend Wrapped</strong></li>
+          </ul>
+        </aside>
       </div>
     </section>
 
-    <!-- Download / Access Slots (Phase 0 honest states) -->
+    <!-- Core Highlights -->
+    <div class="band-heading">
+      <h2>Designed for Calm Daily Clarity</h2>
+      <span>Core Capabilities</span>
+    </div>
+
+    <div class="feature-grid" aria-label="Core highlights">
+      <article class="feature-card">
+        <span class="feature-card__num">01</span>
+        <h3>Daily Runway</h3>
+        <p>See what remains safe to spend today based on your active budget pacing—built for quick everyday check-ins, not spreadsheet homework.</p>
+      </article>
+
+      <article class="feature-card">
+        <span class="feature-card__num">02</span>
+        <h3>100% On-Device Vault</h3>
+        <p>Your personal ledger lives directly on your device without forcing an account. Works instantaneously offline with no ad or analytics tracking.</p>
+      </article>
+
+      <article class="feature-card">
+        <span class="feature-card__num">03</span>
+        <h3>Encrypted SafeRooms + Dedicated Settlement Ledger</h3>
+        <p>Shared rooms for trips, flats, or groups keep encrypted records with a separate settlement ledger so shared dues never muddy your personal runway.</p>
+      </article>
+
+      <article class="feature-card">
+        <span class="feature-card__num">04</span>
+        <h3>Debt Simplifier + P2P UPI Quick Pay</h3>
+        <p>Collapse tangled group splits into the fewest possible transfers and jump straight into P2P UPI quick pay when it is time to settle up.</p>
+      </article>
+
+      <article class="feature-card">
+        <span class="feature-card__num">05</span>
+        <h3>Spend Wrapped</h3>
+        <p>Clean periodic recaps generated locally from your own entries—spot habits and category shifts without uploading your private spending log.</p>
+      </article>
+    </div>
+
+    <!-- Download & Access Slots -->
     <div class="band-heading" id="access-slots">
-      <h2>Download &amp; Access Slots</h2>
-      <span>Current Release Stage · Honest Availability</span>
+      <h2>Access &amp; Downloads</h2>
+      <span>Web · Android · Windows</span>
     </div>
 
     <div class="slots">
-      <article class="slot-card slot-card--primary" id="web-companion-handoff">
+      <article class="slot-card slot-card--primary">
         <div class="slot-card__top">
           <h3>Web App / SafeRoom Companion</h3>
-          <span class="status-tag">Primary Slot</span>
+          <span class="pill pill--live">Web Companion</span>
         </div>
         <p>
-          Runs directly in modern browsers as an installable PWA and acts as the SafeRoom Web Companion for invite links.
+          Runs directly in modern browsers as an installable PWA and lets anyone join a SafeRoom invite link with sign-in—no native install required.
         </p>
-        <!-- SWAP: Replace href below with the live production Web App / SafeRoom Companion URL -->
-        <a class="btn btn--primary" href="#saferoom-invite-note">Production URL Pending Swap</a>
-        <span class="eyebrow">Slot ready for live web deploy URL</span>
+        <a class="btn btn--primary" href="#saferoom-invite-note">Web Launch Link Coming Soon</a>
+        <span class="eyebrow">Installable PWA · Browser Access</span>
       </article>
 
       <article class="slot-card">
         <div class="slot-card__top">
           <h3>Android</h3>
-          <span class="status-tag">Packaging Soon (Part 2)</span>
+          <span class="pill pill--soon">Coming Soon</span>
         </div>
         <p>
-          Direct signed <code>.apk</code> release first, followed by Google Play Store <code>.aab</code> submission once packaging and store verification complete.
+          Direct signed <code>.apk</code> release first, followed by Google Play Store <code>.aab</code> availability once packaging and review wrap up.
         </p>
-        <span class="btn btn--muted" aria-disabled="true">Packaging Soon (Part 2)</span>
-        <span class="eyebrow">.apk direct · .aab Play Store later</span>
+        <span class="btn btn--muted" aria-disabled="true">Coming Soon</span>
+        <span class="eyebrow">.apk direct · .aab Play Store</span>
       </article>
 
       <article class="slot-card">
         <div class="slot-card__top">
           <h3>Windows Desktop</h3>
-          <span class="status-tag">Packaging Soon (Part 2)</span>
+          <span class="pill pill--soon">Coming Soon</span>
         </div>
         <p>
-          Desktop build packaged as <code>.exe</code> / <code>.msi</code> for offline-first desk use alongside your local vault.
+          Desktop installer packaged as <code>.exe</code> / <code>.msi</code> for fast, offline-first budgeting right from your desk.
         </p>
-        <span class="btn btn--muted" aria-disabled="true">Packaging Soon (Part 2)</span>
+        <span class="btn btn--muted" aria-disabled="true">Coming Soon</span>
         <span class="eyebrow">.exe / .msi installer</span>
       </article>
     </div>
 
     <!-- SafeRoom Invite Note -->
-    <div class="callout" id="saferoom-invite-note" role="note">
-      <span class="callout__label">SafeRoom Invite Links</span>
-      Opening a SafeRoom invite link without having the MindMySpends app installed? You do not need to wait for a native download—you can join the room straight through the <strong>Web Companion</strong> with sign-in and keep your shared settlement ledger in sync.
+    <div class="aero-callout" id="saferoom-invite-note" role="note">
+      <span class="aero-callout__label">SafeRoom Invite Links</span>
+      Opening a SafeRoom invite link without the MindMySpends app installed? You can join the shared room right in your browser through the <strong>Web Companion</strong> with sign-in and keep your group settlement ledger in sync.
     </div>
 
     <!-- Honest Tier Table -->
     <div class="band-heading" id="tier-table">
-      <h2>Honest Tier Table</h2>
-      <span>Clear Split · Zero Dark Patterns</span>
+      <h2>Simple, Honest Tiers</h2>
+      <span>No Ads · No Dark Patterns</span>
     </div>
 
     <div class="table-wrap">
@@ -187,59 +206,58 @@
         <thead>
           <tr>
             <th scope="col">Tier</th>
-            <th scope="col">Access Model</th>
-            <th scope="col">Included Capabilities</th>
-            <th scope="col">Verification / Licensing</th>
+            <th scope="col">Access</th>
+            <th scope="col">What You Get</th>
+            <th scope="col">Activation</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td><strong>Scout (Free)</strong></td>
-            <td>Login-free personal use; optional sign-in for SafeRooms</td>
+            <td>No login required for personal use; optional sign-in for SafeRooms</td>
             <td>
-              100% on-device vault, Daily Runway, core expense tracking, local Spend Wrapped summaries, and joining/using SafeRooms via sign-in.
+              100% on-device vault, Daily Runway, core expense tracking, local Spend Wrapped summaries, and shared SafeRooms via sign-in.
             </td>
-            <td>No payment required. Zero ads or tracking tiers.</td>
+            <td>Always free to start. No ad-supported tiers.</td>
           </tr>
           <tr>
             <td><strong>Upgraded Tier Pass</strong></td>
             <td>Optional paid pass via Razorpay</td>
             <td>
-              Cross-device sync and expanded utilities built to fund ongoing independent maintenance and new yard bays.
+              Cross-device sync and expanded utilities built for households and power users who want seamless access across screens.
             </td>
             <td>
-              <strong>Signed offline entitlement tokens</strong>—activated automatically without manual license key entry.
+              <strong>Signed offline entitlement tokens</strong>—activates automatically without manual license key entry.
             </td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="callout callout--amber">
-      <span class="callout__label">UI Note &amp; Policies</span>
-      Inside the application, MindMySpends renders a <strong>Dark Aero Glass cockpit UI</strong> built for calm low-glare finance checks. Review how data, accounts, and digital Tier Passes are handled in our
-      <a href="/legal/privacy.html">Privacy Policy</a>,
-      <a href="/legal/terms.html">Terms of Use</a>, and
-      <a href="/legal/refunds.html">Refund &amp; Cancellation Policy</a>.
+    <div class="aero-callout" style="margin-top: 1.5rem;">
+      <span class="aero-callout__label">Questions, Policies &amp; Feedback</span>
+      Looking for backup help or data deletion steps? Visit <a href="/support.html">Support</a>. Read our <a href="/legal/privacy.html">Privacy Policy</a>, <a href="/legal/terms.html">Terms of Use</a>, and <a href="/legal/refunds.html">Refund &amp; Cancellation Policy</a>. Want a feature improved or added? Send it through the <a href="/index.html#bay-04">Feedback &amp; Requests bay</a>.
     </div>
   </main>
 
-  <!-- Consistent Footer -->
+  <!-- Shared Footer -->
   <footer class="site-footer">
     <div class="site-footer__inner">
       <div class="footer-top">
         <div>
           <div class="footer-brand">NAKSHYARD STUDIO</div>
-          <p class="footer-tagline">Independent, privacy-first software. On-device first, fast offline, zero tracking.</p>
+          <p class="footer-tagline">Privacy-first software for everyday clarity. On-device first, fast offline.</p>
         </div>
 
         <nav class="footer-links" aria-label="Footer links">
           <a href="/index.html">Studio Hub</a>
+          <a href="/index.html#bay-04">Feedback</a>
           <a href="/support.html">Support</a>
           <a href="/legal/privacy.html">Privacy</a>
           <a href="/legal/terms.html">Terms</a>
           <a href="/legal/refunds.html">Refunds</a>
           <a href="https://github.com/nakshyard" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.youtube.com/@nakshyard" target="_blank" rel="noopener noreferrer">YouTube</a>
           <a href="https://x.com/nakshyard" target="_blank" rel="noopener noreferrer">X</a>
           <a href="https://instagram.com/nakshyard" target="_blank" rel="noopener noreferrer">Instagram</a>
         </nav>
@@ -247,7 +265,7 @@
 
       <div class="footer-bottom">
         <span>© 2026 NakshYard Studio · nakshyard.studio@gmail.com</span>
-        <span>BAY 01 · MINDMYSPENDS</span>
+        <span>NO AD OR ANALYTICS TRACKERS · SECURITY COOKIES MAY APPLY</span>
       </div>
     </div>
   </footer>

@@ -1,85 +1,92 @@
 # NakshYard Studio — App Registry & Microsite Guide (`APPS_MICROSITE.md`)
 
-> Canonical registry of software shipped, prototyped, and queued under **NakshYard Studio** (`nakshyard`). Keeps public bay specs and download slots honest and synchronized with `index.html` and `/mindmyspends/`.
+> Canonical registry of software shipped, in active build, and parked under **NakshYard Studio** (`nakshyard`). Keeps public bay labels, status badges, and download slots accurate and consistent across `index.html` and `/mindmyspends/`.
 
 ---
 
 ## 1. Bay Registry Overview
 
-| Bay | Product | Status Tag | Platform | Public Sheet |
+| Bay | Role / Label | Product | Platform | Public Page |
 | --- | --- | --- | --- | --- |
-| `BAY 01` | **MindMySpends** | `V1 FROZEN` | Web PWA / Android / Windows | `/mindmyspends/index.html` |
-| `BAY 02` | **StudyDesk SaaS** | `PROTOTYPE` | Multi-Tenant Web SaaS | Pending public sheet |
-| `BAY 03` | **Open Slot** | `IN THE YARD` | TBD (revenue-funded queue) | — |
+| `BAY 01` | **Available Now** | **MindMySpends** | Web PWA / Android / Windows | `/mindmyspends/index.html` *(Dark Aero Glass theme)* |
+| `BAY 02` | **In Active Build** | **StudyDesk SaaS** | Multi-Tenant Web App | Feedback via `/index.html#bay-04` |
+| `BAY 03` | **Parked Ideas** | **Future concepts** | TBD | Pitch via `/index.html#bay-04` |
+| `BAY 04` | **Feedback & Requests** | Direct email + copyable idea/improvement templates | `mailto:nakshyard.studio@gmail.com` | `/index.html#bay-04` |
 
 ---
 
-## 2. BAY 01 — MindMySpends
+## 2. BAY 01 — MindMySpends (`Available Now`)
 
-- **Status:** `V1 FROZEN`
 - **Public Microsite:** `/mindmyspends/index.html`
-- **In-App Visual Identity:** Dark Aero Glass cockpit UI (`#0b1118`) — deliberately contrasted with the daylight drafting-blueprint Studio Hub.
-- **Storage Architecture:** Local Vault (100% on-device, login-free) + End-to-End Encrypted SafeRooms (no server-side plaintext keys).
+- **Visual Theme:** Dark Aero Glass (`assets/mindmyspends.css`, `#0b1118` midnight slate with frosted glass surfaces and `#38bdf8` cyan accent), keeping the shared top navigation and footer linked back to the Studio Hub.
+- **Storage & Backend Reference:**
+  - Local Vault: 100% on-device, login-free personal ledger.
+  - Shared SafeRooms: End-to-end encrypted payloads (no server-side plaintext keys).
+  - Firebase Project ID placeholder: `nakshyard-mindmyspends` *(reference only — zero client secrets or API keys committed to this repo)*.
 
-### Core Feature Highlights
-1. **Daily Runway** — Safe-to-spend daily pacing derived from active budgets.
-2. **100% On-Device Vault** — Offline-first personal ledger; zero telemetry or ad SDKs.
-3. **Encrypted SafeRooms + Dedicated Settlement Ledger** — Shared group rooms kept separate from personal runway math.
-4. **Debt Simplifier + P2P UPI Quick Pay** — Minimal-transfer settlement calculation with fast UPI handoff.
-5. **Spend Wrapped** — Local periodic spending recaps without uploading private entries.
+### Core Highlights
+1. **Daily Runway** — Safe-to-spend daily pacing from active budgets.
+2. **100% On-Device Vault** — Offline-first personal tracking with no ad or analytics trackers.
+3. **Encrypted SafeRooms + Dedicated Settlement Ledger** — Group balances separated from personal runway math.
+4. **Debt Simplifier + P2P UPI Quick Pay** — Fewer settlement transfers with quick UPI handoff.
+5. **Spend Wrapped** — Local periodic recaps without uploading private entries.
 
-### Download & Access Slots
+### Access & Download Slots
 
-| Slot | Current State | Phase / Target | Notes |
-| --- | --- | --- | --- |
-| **Web App / SafeRoom Companion** | Primary Slot (`Production URL Pending Swap`) | Phase 0 | Installable PWA; also serves as the SafeRoom Web Companion for invite links opened without a native install. Swap `href` at the `<!-- SWAP: ... -->` comment in `mindmyspends/index.html`. |
-| **Android** | `Packaging Soon (Part 2)` | Part 2 | Direct signed `.apk` first; Google Play Store `.aab` listing later. |
-| **Windows Desktop** | `Packaging Soon (Part 2)` | Part 2 | Desktop installer packaged as `.exe` / `.msi`. |
+| Slot | Public Status | Notes |
+| --- | --- | --- |
+| **Web App / SafeRoom Companion** | `Web Companion` (`Web Launch Link Coming Soon`) | Installable PWA and browser entry point for SafeRoom invite links; swap anchor target once the production URL is live. |
+| **Android** | `Coming Soon` | Direct signed `.apk` first, followed by Google Play `.aab`. |
+| **Windows Desktop** | `Coming Soon` | Desktop installer packaged as `.exe` / `.msi`. |
 
 ### Tier Structure
-- **Scout (Free):** Login-free on-device vault, Daily Runway, core tracking, local Spend Wrapped, and SafeRooms via optional sign-in.
-- **Upgraded Tier Pass:** Optional paid pass processed via **Razorpay**; unlocks cross-device sync and expanded utilities using **signed offline entitlement tokens** (zero manual license key entry).
+- **Scout (Free):** No login required for personal use; optional sign-in for SafeRooms; core tracking, Daily Runway, local Spend Wrapped.
+- **Upgraded Tier Pass:** Optional paid pass via **Razorpay** for cross-device sync and expanded utilities; activated automatically via **signed offline entitlement tokens** (no manual key entry).
 
-### Compliance Dependencies
-- Privacy Policy: `/legal/privacy.html` (zero tracking, local storage, SafeRoom E2EE, Razorpay note, deletion rights).
-- Terms of Use: `/legal/terms.html` (utility disclaimer, local backup responsibility, Tier Pass licensing).
-- Refund & Cancellation Policy: `/legal/refunds.html` (7-day goodwill window + duplicate/failed-activation protection via Razorpay).
-- Data Deletion Guide (Google Play requirement): `/support.html#data-deletion`.
+### Compliance Pages
+- Privacy Policy: `/legal/privacy.html` *(includes honest hosting/edge security & future session cookie disclosures)*
+- Terms of Use: `/legal/terms.html`
+- Refund & Cancellation Policy: `/legal/refunds.html`
+- Data Deletion Guide: `/support.html#data-deletion`
 
 ---
 
-## 3. BAY 02 — StudyDesk SaaS
+## 3. BAY 02 — StudyDesk SaaS (`In Active Build`)
 
-- **Status:** `PROTOTYPE`
-- **Platform:** Multi-Tenant Web SaaS
-- **Niche:** Self-study library management
-- **Key Prototype Capabilities:**
+- **Platform:** Multi-Tenant Web App
+- **Focus:** Self-study library management
+- **Capabilities:**
   - Isolated per-library tenant workspaces
   - Shift-based seat maps
   - Staff role-based access control (RBAC)
   - Dual payment ledgers
-- **Public Microsite:** Not yet created (`Public Sheet Pending` badge shown on the Studio Hub). Create `/studydesk/index.html` once ready for public onboarding.
+- **User Input Channel:** Improvements and workflow requests link straight to **Bay 04 · Feedback & Requests** (`/index.html#bay-04`).
+- **Cookie/Session Note:** When StudyDesk SaaS launches publicly, document its strictly necessary workspace authentication/session cookies in `/legal/privacy.html` and on its future microsite page.
 
 ---
 
-## 4. Checklist for Adding Future Bays (`BAY 03+`)
+## 4. BAY 03 — Future Concepts (`Parked Ideas`)
 
-When revenue funds a new project or a prototype graduates to a public sheet:
+- Holds upcoming everyday utility ideas while **Bay 01** and **Bay 02** have active focus.
+- Visitors can pitch concepts using **Template A (New App Idea)** inside **Bay 04** (`/index.html#bay-04`).
 
-1. **Assign a Bay Number & Status Tag:**
-   - Update `BAY 03` (or append `BAY 05+` and adjust `Active Bays` in the `BAY 00` spec box and `X / Y` coordinate label in `index.html`).
-   - Use signal amber (`#B45309`) status tags only (`PROTOTYPE`, `IN THE YARD`, `V1 FROZEN`, `PACKAGING SOON`).
-2. **Create the Product Microsite:**
-   - Add `/<slug>/index.html` reusing `/assets/styles.css`, `/assets/app.js`, consistent top spec bar, breadcrumb, and footer.
-   - Include honest download/access slot states — never ship dead buttons or unverified store badges.
-3. **Update Side Rail & Navigation:**
-   - Add `<a href="#bay-0X" data-bay-link="bay-0X">BAY 0X</a>` to `.coord-rail` in `index.html`.
-   - Link the new bay from the `index.html` horizontal spec track.
-4. **Update Compliance Docs (if data, auth, or payments change):**
-   - Review `/legal/privacy.html`, `/legal/terms.html`, `/legal/refunds.html`, and `/support.html` before accepting real user data or Razorpay payments.
-5. **Update `APPS_MICROSITE.md` & `STUDIO_HUB.md`:**
-   - Record the product summary, status, platform slots, and page-map entry.
-6. **Run Pre-Upload Verification:**
-   - Confirm all internal relative links resolve cleanly.
-   - Confirm zero external trackers, fonts CDN calls, or third-party scripts exist.
-   - Test mobile width (`360px`), keyboard focus order, `prefers-reduced-motion: reduce`, and print layout for legal pages.
+---
+
+## 5. BAY 04 — Feedback & Requests
+
+- Direct inbox: `nakshyard.studio@gmail.com`
+- Provides two copy-ready email templates (plus pre-filled `mailto:` links):
+  1. **Template A — New App Idea** (`Bay 03 Candidate`)
+  2. **Template B — Improvement / Feature Request** (`MindMySpends | StudyDesk SaaS`)
+- Also houses the public channel links: GitHub (`github.com/nakshyard`), YouTube (`youtube.com/@nakshyard`), X (`x.com/nakshyard`), Instagram (`instagram.com/nakshyard`).
+
+---
+
+## 6. Checklist for Promoting or Adding a Bay
+
+1. Update the bay's role label (`Available Now`, `In Active Build`, `Parked Ideas`) and summary counts in `index.html` (`BAY 00` Studio Sheet spec box).
+2. Create or update the product microsite (`/<slug>/index.html`) matching the product's visual language while keeping the shared navigation back to the Studio Hub.
+3. Keep all copy audience-first — no internal milestone codes, funding notes, or meta UI disclaimers on public HTML pages.
+4. Keep zero secrets, API keys, or service credentials in the repository.
+5. Update cookie/session disclosures in `/legal/privacy.html` if the product adds authentication or session cookies.
+6. Verify every internal link/anchor resolves cleanly before pushing to `github.com/nakshyard/studio-site`.

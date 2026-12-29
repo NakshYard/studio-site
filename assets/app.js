@@ -1,6 +1,6 @@
 /* ==========================================================================
    NakshYard Studio — Minimal Progressive Enhancement
-   Zero cookies, zero storage, zero analytics, zero external requests.
+   No analytics, no tracking, no persistent client storage.
    ========================================================================== */
 (function () {
   "use strict";
@@ -16,7 +16,6 @@
       mobileNav.classList.toggle("is-open", !expanded);
     });
 
-    // Close drawer when a link inside is clicked
     mobileNav.addEventListener("click", function (event) {
       if (event.target.closest("a")) {
         navToggle.setAttribute("aria-expanded", "false");
@@ -24,7 +23,6 @@
       }
     });
 
-    // Close drawer on Escape
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape" && mobileNav.classList.contains("is-open")) {
         navToggle.setAttribute("aria-expanded", "false");
@@ -34,9 +32,7 @@
     });
   }
 
-  // 2. Copy email button with inline confirmation
-  var copyButtons = document.querySelectorAll("[data-copy-email]");
-
+  // 2. Clipboard helper
   function fallbackCopy(text) {
     var area = document.createElement("textarea");
     area.value = text;
@@ -55,19 +51,21 @@
     return ok;
   }
 
-  copyButtons.forEach(function (button) {
+  function bindCopyButton(button, getText, successLabel, feedbackMessage) {
     var defaultLabel = button.textContent;
     var timerId = null;
 
     button.addEventListener("click", function () {
-      var email = button.getAttribute("data-copy-email") || "nakshyard.studio@gmail.com";
+      var text = getText();
+      if (!text) return;
+
       var feedbackId = button.getAttribute("data-feedback-target");
       var feedbackEl = feedbackId ? document.getElementById(feedbackId) : null;
 
       var onSuccess = function () {
-        button.textContent = "Copied";
+        button.textContent = successLabel;
         if (feedbackEl) {
-          feedbackEl.textContent = "Email copied: " + email;
+          feedbackEl.textContent = feedbackMessage(text);
         }
         if (timerId) {
           clearTimeout(timerId);
@@ -77,29 +75,53 @@
           if (feedbackEl) {
             feedbackEl.textContent = "";
           }
-        }, 2400);
+        }, 2600);
       };
 
       var onFailure = function () {
         if (feedbackEl) {
-          feedbackEl.textContent = "Select & copy: " + email;
+          feedbackEl.textContent = "Please select and copy manually.";
         }
       };
 
       if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(email).then(onSuccess, function () {
-          if (fallbackCopy(email)) {
+        navigator.clipboard.writeText(text).then(onSuccess, function () {
+          if (fallbackCopy(text)) {
             onSuccess();
           } else {
             onFailure();
           }
         });
-      } else if (fallbackCopy(email)) {
+      } else if (fallbackCopy(text)) {
         onSuccess();
       } else {
         onFailure();
       }
     });
+  }
+
+  // Copy email buttons
+  document.querySelectorAll("[data-copy-email]").forEach(function (button) {
+    bindCopyButton(
+      button,
+      function () { return button.getAttribute("data-copy-email") || "nakshyard.studio@gmail.com"; },
+      "Copied",
+      function (text) { return "Email copied: " + text; }
+    );
+  });
+
+  // Copy template buttons
+  document.querySelectorAll("[data-copy-target]").forEach(function (button) {
+    bindCopyButton(
+      button,
+      function () {
+        var targetId = button.getAttribute("data-copy-target");
+        var targetEl = targetId ? document.getElementById(targetId) : null;
+        return targetEl ? targetEl.textContent.trim() : "";
+      },
+      "Template Copied",
+      function () { return "Template copied — paste into your email."; }
+    );
   });
 
   // 3. Subtle active-bay highlight & side coordinate rail sync
