@@ -17,7 +17,7 @@
 | **GitHub** | `https://github.com/nakshyard` |
 | **YouTube** | `https://www.youtube.com/@nakshyard` |
 | **X (Twitter)** | `https://x.com/nakshyard` |
-| **Instagram** | `https://instagram.com/nakshyard` |
+| **Instagram** | `https://www.instagram.com/nakshyard.studio/` |
 | **Firebase Project ID (placeholder ref only)** | `nakshyard-mindmyspends` *(no API keys, client secrets, or service credentials stored in this repo)* |
 
 ---

@@ -78,7 +78,7 @@
 - Provides two copy-ready email templates (plus pre-filled `mailto:` links):
   1. **Template A — New App Idea** (`Bay 03 Candidate`)
   2. **Template B — Improvement / Feature Request** (`MindMySpends | StudyDesk SaaS`)
-- Also houses the public channel links: GitHub (`github.com/nakshyard`), YouTube (`youtube.com/@nakshyard`), X (`x.com/nakshyard`), Instagram (`instagram.com/nakshyard`).
+- Also houses the public channel links: GitHub (`github.com/nakshyard`), YouTube (`youtube.com/@nakshyard`), X (`x.com/nakshyard`), Instagram (`https://www.instagram.com/nakshyard.studio/`).
 
 ---
 
